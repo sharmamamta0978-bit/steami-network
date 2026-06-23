@@ -87,7 +87,7 @@ export const LandingHero = () => {
 
   return (
     <HeroElementDistortionProvider>
-      <section className="relative min-h-[min(90svh,_600px)] flex items-center pt-20 md:pt-0 overflow-x-hidden">
+      <section className="relative flex items-center pt-28 overflow-x-hidden">
         {/* Mouse Follow Glow - Refined for "Scientific Command Center" vibe in light mode */}
         <motion.div
           className="fixed inset-0 z-0 pointer-events-none"
@@ -115,7 +115,7 @@ export const LandingHero = () => {
           )}
         </div>
 
-        <div className="container relative z-10 mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center py-8 lg:py-0">
+        <div className="container relative z-10 mx-auto px-6 grid grid-cols-1 gap-8 items-center py-8 lg:py-0">
           {/* Left Side: Content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
@@ -314,7 +314,7 @@ export const LandingHero = () => {
             initial={{ opacity: 0, scale: 0.95, filter: "blur(4px)" }}
             animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
             transition={{ duration: 0.8, ease: "easeOut", delay: 0.1 }}
-            className="relative flex items-center justify-center w-full
+            className="hidden relative flex items-center justify-center w-full
                        min-h-[280px]
                        md:min-h-[380px]
                        lg:min-h-[520px]
